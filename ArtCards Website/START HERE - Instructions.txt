@@ -1,0 +1,29 @@
+﻿ARTCARDS WEBSITE: SIMPLE INSTALLATION GUIDE
+
+WHAT YOU NEED
+A Windows computer and the ArtCards Website Installer.exe file. You do not need to install any special software or have an internet connection to view the website. This installer is for Windows; it does not install the site on a web host automatically.
+
+INSTALL THE WEBSITE
+1. Double-click ArtCards Website Installer.exe.
+2. If Windows asks whether you want to run the file, review the prompt. Since this is a custom installer without a commercial code-signing certificate, Windows may display a warning.
+3. Select a place to keep the site, such as Documents, and click OK.
+4. The installer creates a folder named ArtCards Website in the location you selected. If a folder with that name already exists, choose a different location to avoid overwriting your files.
+5. When installation finishes, choose Yes to open the folder.
+
+VIEW THE WEBSITE ON YOUR COMPUTER
+1. Open the ArtCards Website folder.
+2. Double-click index.html. The site will open in your normal web browser.
+3. Click products, search, or choose a category to explore. If you make changes and do not see them, refresh the browser page.
+4. The contact links open your email app or phone app. They do not collect orders or payments on the website.
+
+PUT THE WEBSITE ONLINE
+1. Sign in to your web hosting account. If you need help finding the file manager or website folder, ask your host's support team.
+2. Open the host's File Manager and find the folder for your website. It is often called public_html, www, or htdocs; the host can tell you the correct folder.
+3. Open the ArtCards Website folder on your computer. Upload everything INSIDE that folder, including index.html, styles.css, script.js, and the entire assets folder. Keep the files and folders together. Do not upload only the index.html file.
+4. Visit your website address in a browser. If it does not show the website, ask your host to check that the files are in the correct public folder.
+
+BEFORE SHARING THE SITE
+Check the phone number, email address, mailing address, product availability, permission to use the pictures, and every price and setup charge. Catalog pricing can be out of date. Some products refer to the original catalog sheets or ask customers to request a quote; the additional PDF and Word catalogs are linked as original files.
+
+TO MOVE THE WEBSITE
+Copy the entire ArtCards Website folder to a USB drive or another computer. The folder must keep its assets folder and files together. To remove the local copy, delete the folder. This does not remove a copy uploaded to a web host.
